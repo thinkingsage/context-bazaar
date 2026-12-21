@@ -11,7 +11,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { serializeCanonical } from "../rosetta/canonical";
 import type { KnowledgeArtifact, WorkflowFile } from "../schemas";
 import { makeArtifact, makeFrontmatter } from "./test-helpers";

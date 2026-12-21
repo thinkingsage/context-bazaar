@@ -10,7 +10,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import {
 	CLAUDE_CODE_CONTRACT,
 	CLINE_CONTRACT,

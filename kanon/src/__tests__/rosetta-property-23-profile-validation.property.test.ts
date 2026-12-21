@@ -13,7 +13,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { type ForgeConfig, validateProfiles } from "../config";
 import type { JsonValue } from "../schemas";
 

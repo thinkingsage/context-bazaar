@@ -11,7 +11,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { normalizePlanPath, validatePlan } from "../rosetta/plan";
 import { arbNormalizedRelativePath } from "./rosetta-arbitraries";
 

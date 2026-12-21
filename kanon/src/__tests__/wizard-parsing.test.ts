@@ -1,5 +1,5 @@
 import { describe, expect, mock, test } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 
 // Mock @clack/prompts so wizard module can load without interactive prompts
 mock.module("@clack/prompts", () => ({

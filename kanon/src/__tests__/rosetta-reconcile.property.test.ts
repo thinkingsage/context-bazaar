@@ -16,7 +16,7 @@
  */
 
 import { describe, expect, test } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { reconcileArtifact } from "../rosetta/reconcile";
 import {
 	DEFAULT_FIELD_OWNERSHIP_POLICY,

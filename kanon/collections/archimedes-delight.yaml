@@ -4,4 +4,12 @@ description: "A research science skillset that assists Johns Hopkins staff and f
 version: "0.1.0"
 author: Steven J. Miklovic
 trust: community
-tags: [science, academia, research, literature-review, dataset-discovery, citation-management]
+tags:
+  [
+    science,
+    academia,
+    research,
+    literature-review,
+    dataset-discovery,
+    citation-management,
+  ]

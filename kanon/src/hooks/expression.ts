@@ -74,12 +74,7 @@ export interface OrNode {
 }
 
 export type ExprNode =
-	| OrNode
-	| AndNode
-	| NotNode
-	| EqualityNode
-	| StateRefNode
-	| PredicateNode;
+	OrNode | AndNode | NotNode | EqualityNode | StateRefNode | PredicateNode;
 
 /** Parsed boolean expression AST returned by {@link parseExpression}. */
 export type ParsedExpression = ExprNode;

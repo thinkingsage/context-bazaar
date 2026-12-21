@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import type { BackendConfig } from "../../backends/types";
 import { resolveEntryBackend } from "../backend-resolver";
 

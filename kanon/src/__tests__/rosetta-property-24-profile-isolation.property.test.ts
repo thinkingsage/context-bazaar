@@ -17,7 +17,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import type { SourceDocument, TranslationResult } from "../schemas";
 import type { CollisionPolicy } from "../translation-application-policy";
 import type {
