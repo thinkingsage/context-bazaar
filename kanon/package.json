@@ -65,6 +65,10 @@
 		"tiktoken": "^1.0.22",
 		"zod": "^4.6.7"
 	},
+	"overrides": {
+		"ws": "^8.23.4",
+		"zod": "^4.6.7"
+	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.11",
 		"@codecov/rollup-plugin": "^2.0.1",

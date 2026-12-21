@@ -1,0 +1,1 @@
+Remediate high/critical dependency advisories: bump transitive packages (body-parser, cross-spawn, engine.io, mongoose, undici, ws, zod and others) via lockfile updates and package.json overrides in kanon and souk-compass
