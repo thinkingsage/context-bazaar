@@ -32,7 +32,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { reconcileUpstreams } from "../reconcile-orchestrator";
 import { serializeCanonical } from "../rosetta/canonical";
 import {

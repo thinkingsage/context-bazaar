@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { applyBoostMap } from "../boost-map.js";
 import type { BoostEntry } from "../root-config.js";
 

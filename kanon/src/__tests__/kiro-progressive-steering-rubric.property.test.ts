@@ -2,7 +2,7 @@ import { afterEach, describe, expect, test } from "bun:test";
 import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { printKiroFrontmatter } from "../adapters/kiro-frontmatter";
 import type { KiroInclusionMode } from "../adapters/kiro-inclusion";
 import { gradeProgressiveSteering } from "../eval/rubrics/kiro-progressive-steering";

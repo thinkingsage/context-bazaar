@@ -14,7 +14,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import {
 	BUILTIN_FORMAT_CONTRACTS,
 	KIRO_POWER_CONTRACT,

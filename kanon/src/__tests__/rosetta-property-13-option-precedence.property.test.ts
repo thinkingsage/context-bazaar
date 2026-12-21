@@ -15,7 +15,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { resolveFormat } from "../format-registry";
 import { BUILTIN_FORMAT_CONTRACTS } from "../rosetta/builtins/contracts";
 import {

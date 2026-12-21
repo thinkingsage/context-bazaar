@@ -10,7 +10,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 
 import { KIRO_POWER_CONTRACT } from "../rosetta/builtins/contracts";
 import { translateKiroPower } from "../rosetta/builtins/sources/kiro-power";

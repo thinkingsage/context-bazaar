@@ -14,7 +14,7 @@
  */
 
 import { describe, expect, it } from "bun:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import {
 	createDiagnostic,
 	DIAGNOSTIC_CODE_REGISTRY,
@@ -264,13 +264,12 @@ describe("Property 20: Diagnostics are structured, located, ordered, and plan-sa
 			fc.assert(
 				fc.property(
 					arbDiagnosticSet(),
-					fc.infiniteStream(fc.nat()),
+					fc.array(fc.nat(), { minLength: 64, maxLength: 64 }),
 					(diagnostics, seeds) => {
 						// Shuffle the diagnostics using seeds as source of randomness
 						const shuffled = [...diagnostics];
-						const seedIter = seeds[Symbol.iterator]();
 						for (let i = shuffled.length - 1; i > 0; i--) {
-							const j = seedIter.next().value! % (i + 1);
+							const j = seeds[i % seeds.length] % (i + 1);
 							[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
 						}
 

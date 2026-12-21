@@ -7,7 +7,7 @@
  * Requirements: 8.1, 8.2, 8.5, 8.6, 16.1, 16.3, 16.4, 16.10
  */
 
-import fc from "fast-check";
+import * as fc from "fast-check";
 import type {
 	CanonicalCapability,
 	CanonicalVersionRange,

@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { resolve } from "node:path";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { kiroAdapter } from "../adapters/kiro";
 import type { CanonicalEvent, CanonicalHook } from "../schemas";
 import { createTemplateEnv } from "../template-engine";
