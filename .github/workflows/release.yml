@@ -28,7 +28,7 @@ jobs:
 
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: "1.4.2"
 
       - name: Cache Bun dependencies
         uses: actions/cache@v6
@@ -85,7 +85,7 @@ jobs:
 
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: "1.4.2"
 
       - name: Cache Bun dependencies
         uses: actions/cache@v6
@@ -148,7 +148,7 @@ jobs:
 
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: "1.4.2"
 
       - name: Cache Bun dependencies
         uses: actions/cache@v6
@@ -229,7 +229,7 @@ jobs:
       # PR must not red the release.
       - name: Open changelog-sync PR
         continue-on-error: true
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           base: main
           branch: chore/changelog-${{ github.ref_name }}
@@ -268,7 +268,7 @@ jobs:
 
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: "1.4.2"
 
       - name: Cache Bun dependencies
         uses: actions/cache@v6
