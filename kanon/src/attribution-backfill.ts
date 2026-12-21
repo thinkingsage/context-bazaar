@@ -27,10 +27,7 @@ import type {
 } from "./schemas";
 /** Where a scanned artifact lands after classification. */
 export type BackfillClassification =
-	| "skip-in-house"
-	| "skip-has-attribution"
-	| "clean"
-	| "manual-review";
+	"skip-in-house" | "skip-has-attribution" | "clean" | "manual-review";
 
 export interface BackfillPlan {
 	name: string;

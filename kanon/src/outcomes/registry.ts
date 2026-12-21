@@ -46,10 +46,7 @@ export interface OutcomeRef {
 
 /** The kinds of finding the registry check can produce. */
 export type CollisionKind =
-	| "collision"
-	| "ambiguous"
-	| "duplicate-id"
-	| "acknowledged-overlap";
+	"collision" | "ambiguous" | "duplicate-id" | "acknowledged-overlap";
 
 /**
  * A finding about a pair of outcome references. `collision` and `duplicate-id`

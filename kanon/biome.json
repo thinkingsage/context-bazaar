@@ -2,6 +2,7 @@
 	"files": {
 		"includes": [
 			"src/**",
+			"!!src/__tests__/fixtures",
 			"mcp-servers/*/src/**",
 			"scripts/**",
 			"evals/**",

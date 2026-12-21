@@ -84,10 +84,7 @@ const PRIMARY_MARKER: Record<BackfillSourceFormat, string> = {
  * assigned to each distilled artifact considered.
  */
 export type BackfillOutcome =
-	| "backfilled"
-	| "skipped-has-provenance"
-	| "unmatched"
-	| "translation-failed";
+	"backfilled" | "skipped-has-provenance" | "unmatched" | "translation-failed";
 
 /**
  * The result of considering a single distilled artifact for backfill.

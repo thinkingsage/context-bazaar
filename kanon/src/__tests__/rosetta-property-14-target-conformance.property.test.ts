@@ -161,7 +161,7 @@ function arbMcpServers(): fc.Arbitrary<KnowledgeArtifact["mcpServers"]> {
 			name: fc.stringMatching(/^[a-z][a-z0-9-]{1,12}$/),
 			transport: fc.constant("stdio" as const),
 			command: fc.constant("npx"),
-			args: fc.constant(["-y", "test-server"]),
+			args: fc.constant(["-y", "test-server"] as string[]),
 			env: fc.constant({ API_KEY: "${API_KEY}" }),
 		}),
 		{ minLength: 0, maxLength: 2 },

@@ -34,11 +34,7 @@ export const CONFIG_FILENAME = ".config.kiro";
 
 /** Lifecycle of a task from a coordination standpoint. */
 export type TaskCoordStatus =
-	| "open"
-	| "claimed"
-	| "in-progress"
-	| "done"
-	| "blocked";
+	"open" | "claimed" | "in-progress" | "done" | "blocked";
 
 export const TASK_COORD_STATUSES: readonly TaskCoordStatus[] = [
 	"open",

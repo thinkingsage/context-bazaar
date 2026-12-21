@@ -13,12 +13,7 @@ import { join } from "node:path";
 // ---------------------------------------------------------------------------
 
 export type ProjectType =
-	| "elixir"
-	| "java"
-	| "node"
-	| "python"
-	| "rust"
-	| "unknown";
+	"elixir" | "java" | "node" | "python" | "rust" | "unknown";
 
 export interface LanguagePreset {
 	type: ProjectType;
