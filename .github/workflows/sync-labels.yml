@@ -18,17 +18,18 @@ on:
         default: false
 
 permissions:
+  contents: read
   issues: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: crazy-max/ghaction-github-labeler@v5
+      - uses: actions/checkout@v7
+      - uses: crazy-max/ghaction-github-labeler@v7
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          yaml-file: .github/labels.yml
+          files: .github/labels.yml
           # Do NOT delete labels absent from the file — the repo also carries
           # GitHub's stock defaults (bug, enhancement, question). Flip to true
           # only after intentionally pruning those.
